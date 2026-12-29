@@ -1,18 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
 
 :root {
-  --background: #1b1a18;
-  --background-light: #29251f;
-  --foreground: #f1e9db;
-  --main: #ed6a5a;
-  --main-light: #f39c91;
-  --main-dark: #e94a35;
-  --logo-primary: #ed6a5a;
-  --grey: #4a4238;
+  --background: #17181b;
+  --background-light: #202124;
+  --foreground: #ededed;
+  --main: #d8695c;
+  --main-light: #e28d82;
+  --main-dark: #c2503f;
+  --logo-primary: #d8695c;
+  --grey: #8b8e94;
   --contrast: #b7c5d6;
   --contrast-light: #06bcc1;
-  --title-background: #f5efe3;
-  --on-main: #fffdfa;
+  --title-background: #ededed;
+  --on-main: #ffffff;
   color-scheme: dark;
 }
 
