@@ -70,15 +70,15 @@
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  background-color: var(--g-accent);
-  border-radius: 4px;
-  padding: 0.4rem 0.8rem;
-  transition: gap 0.2s ease, color 0.2s ease;
-  color: var(--g-text);
+  background-color: var(--main);
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  transition: background-color 0.2s ease;
+  color: #fff;
 }
 
 .fav_cta:hover {
-  gap: 0.6rem;
+  background-color: var(--main-dark);
 }
 
 @media (max-width: 900px) {

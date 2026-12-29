@@ -1,0 +1,140 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.heading {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  color: var(--title-background);
+}
+
+.lede {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  max-width: 48ch;
+  color: color-mix(in srgb, var(--foreground) 78%, transparent);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.project {
+  padding: 2.5rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--foreground) 12%, transparent);
+}
+
+.project:last-child {
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--foreground) 12%, transparent);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.with_image {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.media {
+  order: -1;
+  padding: 0.75rem;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--foreground) 12%, transparent);
+}
+
+.media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.title {
+  font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+  font-weight: 800;
+  color: var(--title-background);
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--main);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.blurb {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  max-width: 68ch;
+  color: var(--foreground);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  margin-left: -0.7rem;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--main);
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.link:hover {
+  background: color-mix(in srgb, var(--main) 16%, transparent);
+  color: var(--main-light);
+}
+
+.pending {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--grey);
+  cursor: default;
+  padding: 0.4rem 0.7rem;
+}
+
+.note {
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--grey);
+}
+
+@media (max-width: 768px) {
+  .with_image {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

@@ -11,19 +11,22 @@ export const Nav = () => {
     <>
       <div className={styles.nav_spacer} />
       <nav className={styles.nav} aria-label="Primary">
-        <div className={styles.nav_logo}>
+        <Link to="/" className={styles.nav_logo} aria-label="Home">
           <ShortLogo height={50} />
           <div className={styles.nav_name}>
             <span>Dan</span>
             <span>Foad</span>
           </div>
-        </div>
+        </Link>
         <ul className={styles.nav_links}>
           <li>
-            <a href="#hero">About</a>
+            <Link to="/projects">Projects</Link>
           </li>
           <li>
             <Link to="/photography">Photography</Link>
+          </li>
+          <li>
+            <Link to="/about">About</Link>
           </li>
           <li>
             <a href="https://linkedin.com/in/danfoad">Contact</a>
@@ -60,13 +63,18 @@ export const Nav = () => {
         {isOpen && (
           <ul className={styles.mobile_menu} id="mobile-menu">
             <li>
-              <a href="#hero" onClick={() => setIsOpen(false)}>
-                About
-              </a>
+              <Link to="/projects" onClick={() => setIsOpen(false)}>
+                Projects
+              </Link>
             </li>
             <li>
               <Link to="/photography" onClick={() => setIsOpen(false)}>
                 Photography
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" onClick={() => setIsOpen(false)}>
+                About
               </Link>
             </li>
             <li>

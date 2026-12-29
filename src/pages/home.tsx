@@ -1,7 +1,8 @@
 import { Hero } from "../components/hero";
 import { Nav } from "../components/nav";
+import { FeaturedProjects } from "../components/projects/featured-projects";
 import { Favourites } from "../components/favourites/favourites";
-import { About } from "../components/about";
+import { CareerHighlight } from "../components/career/career-highlight";
 import styles from "../app.module.css";
 
 export const Home = () => {
@@ -12,8 +13,9 @@ export const Home = () => {
       </header>
       <main className={styles.main}>
         <Hero />
+        <FeaturedProjects />
         <Favourites />
-        <About />
+        <CareerHighlight />
       </main>
     </div>
   );
