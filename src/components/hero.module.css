@@ -13,14 +13,26 @@
 }
 
 .splash_image {
-  border-bottom: 8px solid var(--main);
+  position: relative;
   display: flex;
   align-items: flex-end;
   padding-left: 1rem;
 }
 
+.splash_image::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 8px;
+  background: var(--main);
+  z-index: 1;
+}
+
 .splash_image img {
   max-width: 300px;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.6));
 }
 
 .hero_text {
