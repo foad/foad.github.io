@@ -5,7 +5,15 @@ export const Hero = () => {
     <div className={styles.hero_content}>
       <div className={styles.hero_splash}>
         <div className={styles.splash_image}>
-          <img src="/profile_transparent.png" alt="Dan Foad Headshot" />
+          <picture>
+            <source srcSet="/profile.webp" type="image/webp" />
+            <img
+              src="/profile.png"
+              alt="Dan Foad Headshot"
+              width={640}
+              height={960}
+            />
+          </picture>
         </div>
       </div>
       <div className={styles.hero_text} id="hero">
