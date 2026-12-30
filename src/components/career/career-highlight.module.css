@@ -107,3 +107,42 @@
   color: var(--grey);
   margin-top: 0.05rem;
 }
+
+.content {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.cv {
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--main);
+  border: 1px solid color-mix(in srgb, var(--main) 55%, transparent);
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cv:hover {
+  background: color-mix(in srgb, var(--main) 16%, transparent);
+  color: var(--main-light);
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .cv {
+    justify-self: start;
+  }
+}

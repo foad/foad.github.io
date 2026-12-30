@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import styles from "./career-highlight.module.css";
 
 const timeline = [
@@ -36,15 +36,21 @@ export const CareerHighlight = () => {
         </Link>
       </h2>
 
-      <ol className={styles.timeline}>
-        {timeline.map((item) => (
-          <li key={item.role} className={styles.row}>
-            <span className={styles.range}>{item.range}</span>
-            <span className={styles.role}>{item.role}</span>
-            <span className={styles.org}>{item.org}</span>
-          </li>
-        ))}
-      </ol>
+      <div className={styles.content}>
+        <ol className={styles.timeline}>
+          {timeline.map((item) => (
+            <li key={item.role} className={styles.row}>
+              <span className={styles.range}>{item.range}</span>
+              <span className={styles.role}>{item.role}</span>
+              <span className={styles.org}>{item.org}</span>
+            </li>
+          ))}
+        </ol>
+        <a href="/dan-foad-cv.pdf" download className={styles.cv}>
+          Download CV
+          <Download size={16} aria-hidden="true" />
+        </a>
+      </div>
     </section>
   );
 };

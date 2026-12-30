@@ -1,3 +1,4 @@
+import { Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Nav } from "../components/nav";
 import { Footer } from "../components/footer/footer";
@@ -18,7 +19,7 @@ export const About = () => {
           </h1>
           <div className={styles.bio}>
             <p>
-              I am a Lead Developer at Cambridge University Press &amp;
+              I am a Lead Software Engineer at Cambridge University Press &amp;
               Assessment, focusing on the safe use of modern AI technology in
               the educational sector. I work in the Ideation team, exploring
               innovative applications of AI while ensuring ethical and
@@ -43,6 +44,10 @@ export const About = () => {
               .
             </p>
           </div>
+          <a href="/dan-foad-cv.pdf" download className={styles.cv}>
+            Download CV
+            <Download size={16} aria-hidden="true" />
+          </a>
         </section>
 
         <section aria-labelledby="journey-heading">
