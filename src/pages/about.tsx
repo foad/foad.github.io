@@ -24,8 +24,8 @@ export const About = () => {
               the educational sector. I work in the Ideation team, exploring
               innovative applications of AI while ensuring ethical and
               responsible design. Before that I spent roughly six years at Sky,
-              building and leading teams responsible for cross-platform
-              streaming applications for millions of concurrent users.
+              building cross-platform streaming applications for millions of
+              concurrent users.
             </p>
             <p>
               I have just submitted an MSc in Artificial Intelligence at the
