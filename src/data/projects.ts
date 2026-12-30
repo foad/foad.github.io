@@ -12,7 +12,6 @@ export type Project = {
   blurb: string;
   image?: string;
   imageAlt?: string;
-  darkImage?: boolean;
   links: ProjectLink[];
   featured: boolean;
 };
@@ -83,7 +82,6 @@ const PROJECTS: Project[] = [
     image: "/eslint-listeners.webp",
     imageAlt:
       "Code adding an event listener which is never removed, with the ESLint error shown beneath it.",
-    darkImage: true,
     links: [
       {
         label: "npm",

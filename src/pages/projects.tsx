@@ -30,11 +30,7 @@ export const Projects = () => {
               aria-labelledby={`${project.id}-title`}
             >
               {project.image && (
-                <div
-                  className={
-                    project.darkImage ? styles.media_dark : styles.media
-                  }
-                >
+                <div className={styles.media}>
                   <img
                     src={project.image}
                     alt={project.imageAlt ?? ""}
