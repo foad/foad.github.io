@@ -12,6 +12,26 @@
   color: var(--title-background);
 }
 
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
 .bio {
   display: flex;
   flex-direction: column;
@@ -55,4 +75,15 @@
 
 .cv:hover {
   background-color: var(--main-dark);
+}
+
+@media (max-width: 768px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .photo {
+    max-width: 320px;
+  }
 }

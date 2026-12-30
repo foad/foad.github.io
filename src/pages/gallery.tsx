@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import Lightbox from "yet-another-react-lightbox";
 import Captions from "yet-another-react-lightbox/plugins/captions";
 import "yet-another-react-lightbox/styles.css";
@@ -13,7 +12,7 @@ import {
 } from "../data/photos";
 import { PhotoHero } from "../components/photo/photo-hero";
 import { PhotoRow } from "../components/gallery/photo-row";
-import { Logo } from "../components/logo";
+import { CompactNav } from "../components/compact-nav";
 import styles from "../components/gallery/gallery.module.css";
 
 export const Gallery = () => {
@@ -135,15 +134,10 @@ export const Gallery = () => {
   return (
     <div className={styles.gallery} ref={galleryRef}>
       <div className={styles.top}>
-        <header className={styles.header}>
-          <div className={styles.header_left}>
-            <Link to="/" className={styles.brand} aria-label="Back to home">
-              <Logo height={26} />
-            </Link>
-            <span className={styles.header_divider} aria-hidden="true" />
-            <h1 className={styles.page_title}>Photography</h1>
-          </div>
+        <header>
+          <CompactNav />
         </header>
+        <h1 className={styles.visually_hidden}>Photography</h1>
 
         {active && <PhotoHero photo={active} onOpen={openLightbox} />}
       </div>

@@ -23,40 +23,14 @@
   border-bottom: 1px solid var(--g-border);
 }
 
-.header {
-  flex: 0 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding: 1rem clamp(1rem, 4vw, 3rem);
-}
-
-.header_left {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-}
-
-.header_divider {
+.visually_hidden {
+  position: absolute;
   width: 1px;
-  height: 22px;
-  background: var(--g-border);
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
-
-.page_title {
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--g-text);
-}
-
 
 .rows {
   flex: 1 1 auto;
@@ -87,11 +61,6 @@
     flex: 1 1 auto;
     min-height: 0;
     border-bottom: 1px solid var(--g-border);
-  }
-  .header {
-    position: static;
-    border-bottom: none;
-    flex: 0 0 auto;
   }
 
   /* short thumbnail rails strip. one row focused with a peek of its neighbours:
