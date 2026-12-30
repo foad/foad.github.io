@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Nav } from "../components/nav";
+import { Footer } from "../components/footer/footer";
 import { Timeline } from "../components/timeline";
 import app from "../app.module.css";
 import styles from "./about.module.css";
@@ -48,6 +49,7 @@ export const About = () => {
           <Timeline />
         </section>
       </main>
+      <Footer />
     </div>
   );
 };

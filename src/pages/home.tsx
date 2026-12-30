@@ -1,5 +1,6 @@
 import { Hero } from "../components/hero";
 import { Nav } from "../components/nav";
+import { Footer } from "../components/footer/footer";
 import { FeaturedProjects } from "../components/projects/featured-projects";
 import { Favourites } from "../components/favourites/favourites";
 import { CareerHighlight } from "../components/career/career-highlight";
@@ -17,6 +18,7 @@ export const Home = () => {
         <Favourites />
         <CareerHighlight />
       </main>
+      <Footer />
     </div>
   );
 };

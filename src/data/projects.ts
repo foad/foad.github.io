@@ -12,6 +12,7 @@ export type Project = {
   blurb: string;
   image?: string;
   imageAlt?: string;
+  darkImage?: boolean;
   links: ProjectLink[];
   featured: boolean;
 };
@@ -43,7 +44,7 @@ const PROJECTS: Project[] = [
     title: "TERRA",
     subtitle: "UNDP, Build the Future of Crisis Mapping Challenge",
     blurb:
-      "An offline-first community-focused progressive web app for crowdsourced damage assessment in the aftermath of a crisis. Built for UNDP's 'Build the Future of Crisis Mapping' challenge. 2nd place winner.",
+      "An offline-first community-focused progressive web app for crowdsourced damage assessment in the aftermath of a crisis. 2nd place finisher.",
     image: "/terra.webp",
     imageAlt:
       "The TERRA dashboard showing a live damage heatmap on a map, alongside the mobile reporting flow.",
@@ -55,6 +56,45 @@ const PROJECTS: Project[] = [
       },
     ],
     featured: true,
+  },
+  {
+    id: "cleanair-milan",
+    title: "CleanAir Milan",
+    subtitle: "A2A International Innovation Challenge",
+    blurb:
+      "A prototype for turning electricity substations into neighbourhood air quality displays, with local walking routes, a CO2 savings leaderboard, and a companion mobile app. Top 5 finalist.",
+    image: "/cleanair.webp",
+    imageAlt:
+      "An air quality map of the Milan area beside a neighbourhood map with a marked walking route.",
+    links: [
+      {
+        label: "Challenge Details",
+        href: "https://www.innocentive.com/challenges/integrating-community-services-into-above-ground-secondary-substations/",
+      },
+    ],
+    featured: false,
+  },
+  {
+    id: "eslint-plugin-listeners",
+    title: "eslint-plugin-listeners",
+    subtitle: "Open source",
+    blurb:
+      "An ESLint plugin that prevents memory leaks by catching event listeners which are never removed. ~200,000 downloads a month on npm.",
+    image: "/eslint-listeners.webp",
+    imageAlt:
+      "Code adding an event listener which is never removed, with the ESLint error shown beneath it.",
+    darkImage: true,
+    links: [
+      {
+        label: "npm",
+        href: "https://www.npmjs.com/package/eslint-plugin-listeners",
+      },
+      {
+        label: "Source",
+        href: "https://github.com/foad/eslint-plugin-listeners",
+      },
+    ],
+    featured: false,
   },
 ];
 

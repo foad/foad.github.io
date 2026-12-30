@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Nav } from "../components/nav";
+import { Footer } from "../components/footer/footer";
 import { allProjects } from "../data/projects";
 import app from "../app.module.css";
 import styles from "./projects.module.css";
@@ -29,7 +30,11 @@ export const Projects = () => {
               aria-labelledby={`${project.id}-title`}
             >
               {project.image && (
-                <div className={styles.media}>
+                <div
+                  className={
+                    project.darkImage ? styles.media_dark : styles.media
+                  }
+                >
                   <img
                     src={project.image}
                     alt={project.imageAlt ?? ""}
@@ -48,39 +53,42 @@ export const Projects = () => {
 
                 <p className={styles.blurb}>{project.blurb}</p>
 
-                <div className={styles.links}>
-                  {project.links.map((link) =>
-                    link.pending ? (
-                      <span
-                        key={link.label}
-                        className={styles.pending}
-                        aria-disabled="true"
-                      >
-                        {link.label}
-                        <ArrowUpRight size={16} aria-hidden="true" />
-                        {link.note && (
-                          <span className={styles.note}>({link.note})</span>
-                        )}
-                      </span>
-                    ) : (
-                      <a
-                        key={link.label}
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.link}
-                      >
-                        {link.label}
-                        <ArrowUpRight size={16} aria-hidden="true" />
-                      </a>
-                    ),
-                  )}
-                </div>
+                {project.links.length > 0 && (
+                  <div className={styles.links}>
+                    {project.links.map((link) =>
+                      link.pending ? (
+                        <span
+                          key={link.label}
+                          className={styles.pending}
+                          aria-disabled="true"
+                        >
+                          {link.label}
+                          <ArrowUpRight size={16} aria-hidden="true" />
+                          {link.note && (
+                            <span className={styles.note}>({link.note})</span>
+                          )}
+                        </span>
+                      ) : (
+                        <a
+                          key={link.label}
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={styles.link}
+                        >
+                          {link.label}
+                          <ArrowUpRight size={16} aria-hidden="true" />
+                        </a>
+                      ),
+                    )}
+                  </div>
+                )}
               </div>
             </section>
           ))}
         </div>
       </main>
+      <Footer />
     </div>
   );
 };

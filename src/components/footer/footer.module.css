@@ -1,0 +1,32 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: auto;
+  padding: 1.5rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--foreground) 15%, transparent);
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: var(--grey);
+}
+
+.links {
+  display: flex;
+  gap: 0.5rem;
+  margin-right: -0.7rem;
+}
+
+.link {
+  display: inline-flex;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.link:hover {
+  background: color-mix(in srgb, var(--main) 16%, transparent);
+}
